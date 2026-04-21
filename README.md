@@ -8,6 +8,7 @@
 - [Encode/Decode Tools](#encodedecode-tools)
 	- [Base64 Encoder](#base64-encoder)
 	- [Base64 Decoder](#base64-decoder)
+- [Accessibility Testing Tools](#accessibility-testing-tools)
   
 ## Generation Tools
 
@@ -24,3 +25,7 @@
 
 - [Base64 Encoder](https://thedevband.com/base64-encode.html) - Online Base64 Encoder.
 - [Base64 Decoder](https://thedevband.com/base64-decode.html) - Online Base64 Decoder.
+
+## Accessibility Testing Tools
+
+- [Accessalyze](https://accessalyze.com) - Free WCAG 2.1 AA accessibility scanner with AI-powered fix code suggestions. Instantly scan any website for accessibility issues.
