@@ -19,6 +19,7 @@
 
 - [Online Datetime/Timestamp Convertor](https://thedevband.com/datetime-timestamp-epoch-converter.html) - Online Datetime or Timestamp converter is designed to use easily.
 - [Epoch Converter](https://www.epochconverter.com/#tools) - Online Epoch converter.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Encode/Decode Tools
 
